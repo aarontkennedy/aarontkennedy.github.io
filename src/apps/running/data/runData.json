@@ -329,7 +329,8 @@
     "location": "Lutsen, MN",
     "results": [
       { "date": "2014-09-01", "distanceMiles": 103, "time": "35:05:43" },
-      { "date": "2013-09-01", "distanceMiles": 26.2, "time": "05:06:35" }
+      { "date": "2013-09-01", "distanceMiles": 26.2, "time": "05:06:35" },
+      { "date": "2026-09-11", "distanceMiles": 103, "time": "37:45:58" }
     ],
     "url": "https://www.superiorfalltrailrace.com",
     "latLng": [47.13986, -91.47335],
@@ -1028,5 +1029,16 @@
     "latLng": [20.6872, -156.4392],
     "tags": [],
     "notes": "64 out of 205, 50th State"
+  },
+  {
+    "name": "Ute 50",
+    "location": "Moab, UT",
+    "results": [
+      { "date": "2026-08-08", "distanceMiles": 50, "time": "16:53:28" }
+    ],
+    "url": "https://revenantrunning.com/race/ute-100/",
+    "latLng": [38.5148, -109.2226],
+    "tags": [],
+    "notes": "20 out of 37 finishers, 13 DNFs"
   }
 ]
