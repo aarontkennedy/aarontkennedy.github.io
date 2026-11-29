@@ -3,6 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <script>
+      // Project sites (their own repos) are served at case-sensitive paths, so
+      // /oshikwanyama/ or /Knots/ land here. Send them to the right spelling, keeping
+      // the rest of the address, the query and the #/ route.
+      (function () {
+        var projects = ['Oshikwanyama', 'knots', 'phone-games'];
+        var l = window.location;
+        var parts = l.pathname.split('/');
+        for (var i = 0; i < projects.length; i++) {
+          var name = projects[i];
+          if (parts[1] && parts[1] !== name && parts[1].toLowerCase() === name.toLowerCase()) {
+            parts[1] = name;
+            l.replace(parts.join('/') + l.search + l.hash);
+            throw 'redirecting';
+          }
+        }
+      })();
+
       // GitHub Pages 404 redirect for single-page apps.
       // Encodes the full path into the query string, then redirects to index.html.
       // The script in index.html decodes it and restores the URL before React boots.
