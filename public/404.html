@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <script>
       // Project sites (their own repos) are served at case-sensitive paths, so
-      // /oshikwanyama/ or /Knots/ land here. Send them to the right spelling, keeping
+      // /Oshikwanyama/ or /Knots/ land here. Send them to the right spelling, keeping
       // the rest of the address, the query and the #/ route.
       (function () {
-        var projects = ['Oshikwanyama', 'knots', 'phone-games'];
+        var projects = ['oshikwanyama', 'knots', 'phone-games'];
         var l = window.location;
         var parts = l.pathname.split('/');
         for (var i = 0; i < projects.length; i++) {
